@@ -1,0 +1,1 @@
+{"description":"Cash-ballasted diversified US equities paper bot for predicted.gg","engines":{"node":">=22"},"license":"MIT","name":"arus-tenang-equities","private":true,"scripts":{"bot":"node bot.mjs --live","dry":"node bot.mjs --once","test":"node test.mjs"},"type":"module","version":"1.0.0"}
